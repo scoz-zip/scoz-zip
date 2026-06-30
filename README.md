@@ -23,7 +23,10 @@ Busco oportunidades para atuar nas áreas de:
 ### Linguagens
 
 * Python
+* MySQL
+* bcrypt
 * SQL
+* Git / GitHub
 
 ### Banco de Dados
 
