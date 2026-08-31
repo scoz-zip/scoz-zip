@@ -10,10 +10,10 @@ Atualmente estou desenvolvendo projetos práticos para aprimorar minhas habilida
 
 Busco oportunidades para atuar nas áreas de:
 
+* Desenvolvimento de Software
 * Cybersecurity
 * Segurança da Informação
 * Tecnologia Bancária
-* Desenvolvimento Python
 * Banco de Dados
 
 ---
@@ -27,6 +27,7 @@ Busco oportunidades para atuar nas áreas de:
 * bcrypt
 * SQL
 * Git / GitHub
+* JavaScript
 
 ### Banco de Dados
 
